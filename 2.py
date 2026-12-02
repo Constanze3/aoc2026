@@ -43,11 +43,12 @@ def solve2(pattern, goals):
 
     return distance_traveled
 
-start = time.perf_counter()
 pattern = "roygbv"
 with open("input2.txt", "r") as file:
     goals = file.readline().strip()
 
-print(solve2(pattern, goals))
+start = time.perf_counter()
+solution = solve2(pattern, goals)
 end = time.perf_counter()
+print(solution)
 print(f"{(end - start) * 1e6:.1f} µs")
