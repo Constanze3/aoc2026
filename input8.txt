@@ -1,0 +1,31 @@
+Seed: gwcsktvn
+Password start: 1573
+Password length: 16
+
+Seed: abc
+Password start: 6
+Password length: 2
+
+     ##
+abcacbcac
+123456789
+     xx
+
+Seed: abc
+Password start: 7
+Password length: 1
+
+      #
+abcacbcac
+123456789
+  x
+
+Seed: abc
+Password start: 7
+Password length: 2
+
+##
+abcacbcac
+123456789
+   xx
+
